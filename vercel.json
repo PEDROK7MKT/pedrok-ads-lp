@@ -50,6 +50,42 @@
           "value": "public, max-age=86400, stale-while-revalidate=604800"
         }
       ]
+    },
+    {
+      "source": "/(hunter|api)(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        }
+      ]
     }
-  ]
+  ],
+  "rewrites": [
+    {
+      "source": "/hunter",
+      "destination": "/api/hunter/painel"
+    },
+    {
+      "source": "/hunter/",
+      "destination": "/api/hunter/painel"
+    },
+    {
+      "source": "/hunter/login",
+      "destination": "/api/hunter/login"
+    },
+    {
+      "source": "/hunter/sair",
+      "destination": "/api/hunter/sair"
+    }
+  ],
+  "functions": {
+    "api/hunter/*.js": {
+      "maxDuration": 20
+    }
+  }
 }

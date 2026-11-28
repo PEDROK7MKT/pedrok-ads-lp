@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /hunter
+Disallow: /api/
 
 Sitemap: https://www.pk7.com.br/sitemap.xml
