@@ -63,6 +63,15 @@
           "value": "private, no-store, max-age=0"
         }
       ]
+    },
+    {
+      "source": "/email/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noimageindex"
+        }
+      ]
     }
   ],
   "rewrites": [
