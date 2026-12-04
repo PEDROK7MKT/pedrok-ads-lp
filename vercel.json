@@ -96,5 +96,10 @@
     "api/hunter/*.js": {
       "maxDuration": 20
     }
+  },
+  "git": {
+    "deploymentEnabled": {
+      "claude/*": false
+    }
   }
 }
