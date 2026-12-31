@@ -82,6 +82,11 @@ svg, path, text {
 .pk-logo-word{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.01em;text-transform:uppercase;white-space:nowrap;color:#0A0F2C}
 .pk-logo-word--sm{font-size:1rem;letter-spacing:.02em}
 @keyframes pk-marquee{to{transform:translate3d(-50%,0,0)}}
+/* faixa interativa: o bloco pai ignora toques (event-none); a faixa volta a aceitar */
+.pk-logos{pointer-events:auto}
+.pk-logos--js{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;cursor:grab}
+.pk-logos--js::-webkit-scrollbar{display:none}
+.pk-logos--js .pk-logos-track{animation:none!important}
 @media (max-width:991px){.pk-logos{width:100%}}
 @media (max-width:479px){.pk-logos-group{gap:2.25rem;padding-right:2.25rem}.pk-logo{height:2rem}.pk-logo-img{max-height:2rem}.pk-logo-word{font-size:.95rem}}
 @media (prefers-reduced-motion:reduce){.pk-logos-track{animation:none}.pk-logos-group{flex-wrap:nowrap;padding:0 1rem}.pk-logos-group[aria-hidden]{display:none}.pk-logos{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.pk-logos::-webkit-scrollbar{display:none}}
@@ -142,7 +147,12 @@ svg, path, text {
 .pk-btn{width:100%;justify-content:center}
 .pk-about-stats{gap:.5rem;flex-wrap:nowrap}.pk-about-stats li{flex:1 1 0;min-width:0;padding:.75rem .8rem;border-radius:1rem}.pk-about-stats strong{font-size:1.35rem}.pk-about-stats span{font-size:.75rem;line-height:1.25}
 }
-.pk-about-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));max-width:30rem}.pk-about-stats li{min-width:0!important}</style><style id="pk-brand-css">.nav-logo{width:10.5rem}@media (max-width:767px){.nav-logo{width:8rem}}.footer_links-wrapper .is-footer-link{white-space:nowrap}</style></head><!--/$--><body class="body"><div class="page-wrapper"><div data-wf--nav-bar--variant="base" data-wf-component-id="1a172117-4e04-3169-6606-2fc825ae882c" data-wf-variant-state="base" class="nav-bar"><div class="padding-global"><div class="container-large"><div class="nav-bar_component"><a href="#topo" aria-current="page" class="nav_logo-link w-inline-block w--current"><img src="assets/brand/logo-nav.svg" loading="eager" alt="Pedro R Gomes" class="nav-logo"/></a><div class="nav_links-wrapper"><a href="#servicos" class="text-size-regular is_nav-link">Serviços</a><a href="#metodo" class="text-size-regular is_nav-link">Método</a><a href="#quem-sou" class="text-size-regular is_nav-link">Sobre</a><a href="#cases" class="text-size-regular is_nav-link">Cases</a><a href="#faq" class="text-size-regular is_nav-link">FAQ</a><a href="#pilares" class="text-size-regular is_nav-link hide">Stack</a></div><div class="nav_btn"><a href="https://wa.me/5562993684568?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noopener" data-wa class="primary-btn is-small is-nav w-inline-block"><div data-w-id="ac03c961-ddc6-02c7-1b7a-6e11fe08a8ad" class="btn_bg-wrapper"><div class="btn_left-border is-nav"><div class="btn-hover is-left is-nav"></div></div><div class="btn_mid-curve is-nav"><div class="btn-hover is-nav"></div></div><div class="btn_right-border is-nav"><div class="btn-hover is-right is-nav"></div></div></div><div class="primary-btn_arrow w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="/_ext/www.w3.org/2000/svg">
+.pk-about-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));max-width:30rem}.pk-about-stats li{min-width:0!important}</style><style id="pk-brand-css">.nav-logo{width:10.5rem}@media (max-width:767px){.nav-logo{width:8rem}}.footer_links-wrapper .is-footer-link{white-space:nowrap}</style><style id="pk-footer-fix">@media all{.faq-navigation.w--open .faq_answer-wrapper{z-index:0}} /* FAQ: link da resposta aceita toque */
+/* rodapé: colunas cabem no cartão (notebook) e Redes não sai da tela (celular) */
+@media (min-width:992px) and (max-width:1279px){.footer-box{grid-template-columns:repeat(4,minmax(0,1fr));padding-left:3.5rem;padding-right:3.5rem;grid-column-gap:2.5rem}.footer_links-wrapper .is-footer-link{white-space:normal}.footer-btm_wrap{min-width:0}}
+@media (max-width:767px){.footer_links-wrapper .is-footer-link{white-space:normal;overflow-wrap:anywhere}.footer-box>*{min-width:0}}
+@media (max-width:479px){.footer_link-group.is_sm{flex-flow:column;justify-content:flex-start}.footer_link-group.is_sm .sm-wrapper{margin-top:.5rem}}
+</style></head><!--/$--><body class="body"><div class="page-wrapper"><div data-wf--nav-bar--variant="base" data-wf-component-id="1a172117-4e04-3169-6606-2fc825ae882c" data-wf-variant-state="base" class="nav-bar"><div class="padding-global"><div class="container-large"><div class="nav-bar_component"><a href="#topo" aria-current="page" class="nav_logo-link w-inline-block w--current"><img src="assets/brand/logo-nav.svg" loading="eager" alt="Pedro R Gomes" class="nav-logo"/></a><div class="nav_links-wrapper"><a href="#servicos" class="text-size-regular is_nav-link">Serviços</a><a href="#metodo" class="text-size-regular is_nav-link">Método</a><a href="#quem-sou" class="text-size-regular is_nav-link">Sobre</a><a href="#cases" class="text-size-regular is_nav-link">Cases</a><a href="#faq" class="text-size-regular is_nav-link">FAQ</a><a href="#pilares" class="text-size-regular is_nav-link hide">Stack</a></div><div class="nav_btn"><a href="https://wa.me/5562993684568?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noopener" data-wa class="primary-btn is-small is-nav w-inline-block"><div data-w-id="ac03c961-ddc6-02c7-1b7a-6e11fe08a8ad" class="btn_bg-wrapper"><div class="btn_left-border is-nav"><div class="btn-hover is-left is-nav"></div></div><div class="btn_mid-curve is-nav"><div class="btn-hover is-nav"></div></div><div class="btn_right-border is-nav"><div class="btn-hover is-right is-nav"></div></div></div><div class="primary-btn_arrow w-embed"><svg width="100%" height="100%" viewBox="0 0 32 32" fill="none" xmlns="/_ext/www.w3.org/2000/svg">
 	<path d="M16.0013 29.3334C23.3651 29.3334 29.3346 23.3639 29.3346 16.0001C29.3346 8.63628 23.3651 2.66675 16.0013 2.66675C8.63751 2.66675 2.66797 8.63628 2.66797 16.0001C2.66797 23.3639 8.63751 29.3334 16.0013 29.3334Z" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 	<path d="M16 21.3334L21.3333 16.0001L16 10.6667" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 	<path d="M10.668 16H21.3346" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -517,4 +527,18 @@ let video = document.getElementById("mobile-video");
 </script><script>(function(){function faRise(){document.querySelectorAll(".customer-box").forEach(function(box){var h=box.querySelector(".customer-box_header-wrapper");if(!h)return;var d=h.getBoundingClientRect().top-box.getBoundingClientRect().top-28;if(d>0)box.style.setProperty("--fa-rise",d+"px");});}window.addEventListener("load",function(){setTimeout(faRise,1200);});window.addEventListener("resize",function(){clearTimeout(window.__faRiseT);window.__faRiseT=setTimeout(faRise,300);});})();</script><script>(function(){var vids=document.querySelectorAll("video.customer-box_img");if(!vids.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){});}else{v.pause();}});},{threshold:0.15});vids.forEach(function(v){io.observe(v);});})();</script>
 <script>
 
-</script></body></html><!--/$-->
+</script><script>/* faixa de logos: no toque, rolagem automática por JS + arraste com o dedo */
+(function(){var el=document.querySelector('.pk-logos');if(!el)return;
+var touch=matchMedia('(hover: none)').matches,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!touch&&!reduce)return; /* computador: animação CSS, pausa ao passar o mouse */
+el.classList.add('pk-logos--js');if(reduce)return; /* reduzir movimento: só arrastar */
+var g=el.querySelector('.pk-logos-group'),pos=0,last=0,hold=0,vis=true,speed=28;
+function loop(t){var dt=last?Math.min(t-last,64)/1000:0;last=t;var w=g.offsetWidth;
+ if(vis&&!hold&&w){pos+=speed*dt;if(pos>=w)pos-=w;el.scrollLeft=pos}
+ requestAnimationFrame(loop)}
+function stop(){clearTimeout(hold);hold=setTimeout(function(){},1e9)}
+function go(){clearTimeout(hold);hold=setTimeout(function(){var w=g.offsetWidth;pos=el.scrollLeft%w;if(el.scrollLeft>=w)el.scrollLeft=pos;hold=0},2000)}
+el.addEventListener('touchstart',stop,{passive:true});el.addEventListener('touchend',go,{passive:true});el.addEventListener('touchcancel',go,{passive:true});
+el.addEventListener('pointerdown',stop);el.addEventListener('pointerup',go);
+if('IntersectionObserver'in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting},{threshold:0}).observe(el);
+requestAnimationFrame(loop)})();</script></body></html><!--/$-->
