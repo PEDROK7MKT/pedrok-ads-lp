@@ -19,8 +19,10 @@ a.btn{display:inline-block;background:#25D366;color:#fff;font-weight:600;text-de
     ? "Olá, Pedro! Aqui é da " + empresa + ", quero resgatar minha análise gratuita do Google."
     : "Olá, Pedro! Quero resgatar minha análise gratuita do Google.";
   var url = "https://wa.me/5562993684568?text=" + encodeURIComponent(msg);
-  var link = document.getElementById("wa-link");
-  if (link) link.href = url;
+  document.addEventListener("DOMContentLoaded", function(){
+    var link = document.getElementById("wa-link");
+    if (link) link.href = url;
+  });
   window.location.replace(url);
 })();
 </script>
